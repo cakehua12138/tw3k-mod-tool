@@ -1,0 +1,16 @@
+# 本地运行产物 / local runtime artifacts
+backup/
+冲突检查报告.txt
+check_out.txt
+settings.json
+
+# 构建中间物 / build intermediates
+*.pdb
+*.obj
+
+# 系统与编辑器 / OS and editor
+Thumbs.db
+Desktop.ini
+.vs/
+.idea/
+*.user
