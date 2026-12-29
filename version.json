@@ -1,7 +1,7 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "game_version": "1.7.2",
   "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "notes": "v1.3.4\n修复关键崩溃：数据包（放在游戏 data 目录的 MOD）不再被写入激活清单，并自动取消勾选。此前数据包会被重复加载导致启动即闪退（0xC0000005）。同名 MOD 去重；Part1-5 的创意工坊 ID 已并入参考序，订阅版与 data 版排序一致；左下角版本号显示修正。\n\nCritical crash fix: MOD packs living in the game's data folder are no longer written into the active-mod list (and get auto-unchecked). Double-loading them caused instant access-violation crashes at launch. Identical pack names are now deduplicated; Part1-5 workshop IDs are merged into the reference order so subscribed and local copies sort identically; version label fixed.",
-  "sha256": "cddd27da0949c1241c88392fa9f2ad943b2b196400204eab30111963592a99d9"
+  "notes": "v1.3.5\n新增：右下角「开始演绎」悬浮按钮，一键启动游戏；新增「上仙」更新悬浮窗——点击自动检查并强制更新，图标随下载进度由白变金、暗金烟雾上升显示进度，更新不再卡界面（完成显示「参见上仙」并自动重启）。改进：标题栏设置按钮改为日/月图标，点一下直接切换明暗主题；修复亮色主题下卡片白边、虎符图标隐形等显示问题。\n\nv1.3.5\nNew: floating \"开始演绎\" button at bottom-right to launch the game in one click; new floating updater icon — click to auto check & force-update, the figure fades from white to gold with rising smoke showing download progress, no more frozen UI (shows \"参见上仙\" then restarts). Improved: title-bar button is now a sun/moon icon that toggles light/dark theme instantly; fixed light-theme card borders and invisible tab icon issues.",
+  "sha256": "f10c4b3ad38e8976e12858b6f5c9ee0c25cf33790610a9a4966b10fb9c076bfe"
 }
