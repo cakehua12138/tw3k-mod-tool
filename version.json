@@ -1,7 +1,7 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "game_version": "1.7.2",
   "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "notes": "v1.3.6\n改进：右下角悬浮窗合并为一块圆角面板——上方福袋图标点击即自动检查并强制更新（下载中云纹上飘、图标随进度由原色渐变金色），中间提示条显示状态（「主公，已是最新版本」/「感谢主公赏赐！」），下方暗金「开始演绎」按钮一键进游戏；面板底色跟随明暗主题。\n\nv1.3.6\nImproved: the bottom-right floating widgets are merged into one rounded panel — tap the loot-bag icon to auto check & force-update (cloud puffs rise while downloading, the icon fades to gold with progress), a status pill shows the result (\"主公，已是最新版本\" / \"感谢主公赏赐！\"), and the gold \"开始演绎\" button launches the game; panel background follows the light/dark theme.",
-  "sha256": "5ddf9060f770dcb690f7eb714c7e2fa4bfdaf3214b8f1a4b7d25b9428897acb0"
+  "notes": "v1.3.7\n改进：字体子集直接内嵌 exe，单文件即可显示手书体，不再需要 app.ttf；右下角两个独立悬浮窗贴在主窗外侧——福袋更新窗（裸图悬浮、点击不变色、云纹上飘）配深色圆角状态条：检查中···／更新中···xx%／已是最新／感谢主公赏赐！／更新失败，稍后再试；移除主窗中央弹出提示；标题栏太阳改为满圆与月亮对应；一键排序不再按订阅量，未命中合集参考序的 MOD 按 汉化→兼容→配件→补丁→UI→模型→战斗机制→本体/大型 类型分层排列，同层保持原序。\n\nv1.3.7\nImproved: font subset is now embedded in the exe (single file, no app.ttf needed); two separate floating windows pinned outside the main window — loot-bag updater with a dark rounded status bar (检查中··· / 更新中···xx% / 已是最新 / 感谢主公赏赐！ / 更新失败，稍后再试); center toast removed; title-bar sun is now a full circle; one-click sort no longer uses subscription counts — mods outside the reference list are tiered by type (localisation → compat → add-on → patch → UI → model → battle/campaign → core/large), preserving original order within each tier.",
+  "sha256": "861fdc90964519581c2d527fd542b38229e0183a12aeb2662fad5f23fe668467"
 }
