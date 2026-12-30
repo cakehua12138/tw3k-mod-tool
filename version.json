@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "sha256": "6135cb3d745b140563971cb4d215a4e832d01c4eb0f5581c55c18b6edb1a3fb0",
+  "sha256": "9622eb14223d8f1fca6db470f549dec4097c6dfc219d48c25d13841d2e466974",
   "size": 1399296,
   "game_version": "1.7.2",
-  "notes": "v1.4.1: 修复更新弹窗写死旧版本号（动态显示当前版本）；在线更新下载地址字段修复；虎符/青囊底板再次放大防文字裁切。"
+  "notes": "v1.4.2: 虎符/青囊底板加大(132x112)、图标50、文字13号粗体并居中防裁切；更新弹窗动态版本号。"
 }
