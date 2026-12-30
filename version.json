@@ -1,8 +1,8 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "sha256": "9622eb14223d8f1fca6db470f549dec4097c6dfc219d48c25d13841d2e466974",
-  "size": 1399296,
+  "sha256": "6e15ee2bb9706e28ce4501799f2f020e67415cc931f410039e2d37fcab7baaef",
+  "size": 1397760,
   "game_version": "1.7.2",
-  "notes": "v1.4.2: 虎符/青囊底板加大(132x112)、图标50、文字13号粗体并居中防裁切；更新弹窗动态版本号。"
+  "notes": "v1.4.3: 列表名称改用MOD管理器同款中文名(工坊旧标题保留为搜索别名,两个名字都能搜到)；一键排序参考序按当前已启用MOD顺序写死固化(37项)，未启用MOD仍按 汉化→兼容→配件→补丁→UI→模型→战斗机制→本体 分层规则排序，不再钉底与成组干预。"
 }
