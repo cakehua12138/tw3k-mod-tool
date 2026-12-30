@@ -1,7 +1,7 @@
 {
-  "version": "1.3.9",
+  "version": "1.4.0",
+  "sha256": "a49725ce2de6bd70577f44940936ce36097068224a6ecc131246ce03681228a3",
+  "size": 1399296,
   "game_version": "1.7.2",
-  "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "notes": "v1.3.9\n改进：合集参考序纳入自建包——Power_Ma 与燕云将星置于 Part1 真实战场之前，Part2 合并版(2a+2b) 紧随 Part1 之后；新增三包的工坊ID别名，离线包与工坊订阅均可命中。已用解包文件索引核验：合并版覆盖方向不变，power/将星与 Part1 无有害同名冲突。\n\nv1.3.9\nImproved: reference order now includes custom packs — Power_Ma and Yanyun Jiangxing load before Part1, Part2 merged (2a+2b) loads right after Part1; added workshop-id aliases for all three so offline and subscribed copies both match. Verified against unpacked file indexes with no harmful override conflict.",
-  "sha256": "2f88ac6dfac06026a7238e710932bd839bf46d8c66fe49cc8f2ef3d1d92ad71c"
+  "notes": "v1.4.0: 搜索两页通用; 冲突检查仅针对已启用 MOD; #列可点圆底+悬停提示; 列表上方排序说明; 去冲突页类别下拉; 虎符/青囊底板加高防裁切; 字体子集扩充"
 }
