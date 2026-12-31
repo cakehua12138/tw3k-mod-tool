@@ -1,8 +1,8 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "sha256": "eae3d5bd18539a520c03d60d3621ca57596c5adee3bc3169d6fcf7a614ea0a42",
+  "sha256": "a1e2fff6903b13e1eeaa6c22629c101e0539d5784ab205159e148c0fa28cc59a",
   "size": 1397760,
   "game_version": "1.7.2",
-  "notes": "v1.4.3: 列表名称改用MOD管理器同款中文名(工坊旧标题保留为搜索别名,两个名字都能搜到)；一键排序参考序按当前已启用MOD顺序写死固化(37项,Part1-6连排,寇可往/陈王传垫底)；未启用MOD仍按 汉化→兼容→配件→补丁→UI→模型→战斗机制→本体 分层规则排序。"
+  "notes": "v1.4.4: 一键排序参考序更新为你页面最终顺序(37项已启用：大结集→算筹兵牌→船新技能→MRC→旗帜→NGC→MTU→Puzzle→Part1~6连排→新宫府→奇观→地域增益→伯长部曲→寇可往→陈王传)；未启用MOD按 汉化→兼容→配件→补丁→UI→模型→战斗机制→本体 分层排序。"
 }
