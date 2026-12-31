@@ -1,8 +1,8 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.5",
   "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "sha256": "a1e2fff6903b13e1eeaa6c22629c101e0539d5784ab205159e148c0fa28cc59a",
-  "size": 1397760,
+  "sha256": "a67aa391d7a5ae95212712638c95f9bb1735e526dcc12bad1b8b9d54cf7ee14a",
+  "size": 1407488,
   "game_version": "1.7.2",
-  "notes": "v1.4.4: 一键排序参考序更新为你页面最终顺序(37项已启用：大结集→算筹兵牌→船新技能→MRC→旗帜→NGC→MTU→Puzzle→Part1~6连排→新宫府→奇观→地域增益→伯长部曲→寇可往→陈王传)；未启用MOD按 汉化→兼容→配件→补丁→UI→模型→战斗机制→本体 分层排序。"
+  "notes": "v1.4.5: 修复启用本地Part包后游戏内不生效(used_mods补齐本地包)；一键排序固定为 特性面板→Part1→2→3→4→5→6 连排，寇可往/陈王传垫底；未启用MOD仍按 汉化→兼容→配件→补丁→UI→模型→战斗机制→本体 分层排序；搜索双页生效、点击编号改排序顺延。"
 }
