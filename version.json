@@ -1,8 +1,8 @@
 {
-  "version": "1.4.9",
+  "version": "1.4.10",
   "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "sha256": "74bff66c5cd5f3406b10b9cfa44918d575964aa9106e525c8669b7e9ac86aa31",
-  "size": 1442816,
+  "sha256": "b49378d3cff3a31765795b4db2b59e007003b752f6ecaf3d6994370a3a39b5f8",
+  "size": 1442304,
   "game_version": "1.7.2",
-  "notes": "v1.4.9: 新增保存排序与组合悬浮窗（保存/展开/一键启用组合，组合列表只显示MOD名）；组合窗与主窗等高对齐、内框留边、名称加宽不裁切；修复启用后列表跳回顶部；表头加完整边框；滚动条跟随主题。"
+  "notes": "v1.4.10: 修复保存的组合在重启后丢失的问题（配置读取时数组类型判定错误导致组合与排序未恢复并被覆盖）；启用后主题/排序写盘不再抹掉组合。"
 }
