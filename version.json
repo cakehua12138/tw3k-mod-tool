@@ -1,8 +1,8 @@
 {
-  "version": "1.4.7",
+  "version": "1.4.8",
   "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "sha256": "0528b41d0fddc86de32b740f9050497e11558067853e2a842edbc5fd8e40200b",
-  "size": 1416192,
+  "sha256": "c7f0897e57a797673a7711fd2f55db5764048dd9d3d8a6e42a6ad42550e31961",
+  "size": 1416704,
   "game_version": "1.7.2",
-  "notes": "v1.4.7: 特性面板改名并固定排序第6位；花芝北移至陈王传下方；点击开始演绎启动游戏后自动关闭管理器。"
+  "notes": "v1.4.8: 4步8骑包更名为 Part_4B8Q 并固定排在 Part6 之后；Part2/3/4 统一大写文件名；修复启用/禁用后勾选只显示启用导致状态丢失的问题；修复勾选本地MOD未实时写入载入清单。"
 }
