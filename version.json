@@ -1,8 +1,8 @@
 {
-  "version": "1.4.6",
+  "version": "1.4.7",
   "url": "https://github.com/cakehua12138/tw3k-mod-tool/releases/latest/download/TW3KModTool.exe",
-  "sha256": "d23580121e5712bf9b8e0f8c05ddcbae14f75e597f11f3e485042e0b8acf1dc4",
-  "size": 1410560,
+  "sha256": "0528b41d0fddc86de32b740f9050497e11558067853e2a842edbc5fd8e40200b",
+  "size": 1416192,
   "game_version": "1.7.2",
-  "notes": "v1.4.6: 虎符页新增「只显示启用」勾选框，一键过滤出已启用的MOD；与搜索叠加生效，序号仍为真实排序位次。"
+  "notes": "v1.4.7: 特性面板改名并固定排序第6位；花芝北移至陈王传下方；点击开始演绎启动游戏后自动关闭管理器。"
 }
